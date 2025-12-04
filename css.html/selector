@@ -1,0 +1,7 @@
+ /* 1. Selector */
+ h1 {
+ /* 2. Declaration Block (Property: Value;) */
+ color: blue;
+ font-size: 48px;
+ text-align: center;
+ }
